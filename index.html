@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content_sid=width=device-width, initial-scale=1.0">
+<title>Holika Dahan Surprise 🔥</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to top, #1a0000, #000);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    color:white;
+    overflow:hidden;
+}
+
+.page{
+    display:none;
+    text-align:center;
+    width:90%;
+    max-width:400px;
+    padding:30px;
+    border-radius:20px;
+    background: rgba( GP);
+    backdrop-filter: blur(10px);
+    box-shadow:0 0 25px orange;
+}
+
+.active{
+    display:block;
+}
+
+h1{
+    color:orange;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:orange;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:gold;
+}
+
+/* fire glow bottom */
+.fire{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:120px;
+    background: radial-gradient(circle at 50% 100%, orange 10%, red 40%, transparent 70%);
+    animation: flicker 1s infinite alternate;
+}
+
+@keyframes flicker{
+    0%{transform: scaleY(1);}
+    100%{transform: scaleY(1.2);}
+}
+</style>
+</head>
+<body>
+
+<div class="page active" id="page1">
+    <h1>🔥 Holika Dahan 🔥</h1>
+    <p>Aaj kuch jalana hai...</p>
+    <button onclick="nextPage(2)">Kya jalana hai? 😏</button>
+</div>
+
+<div class="page" id="page2">
+    <h1>✨ Aaj ki Agni me ✨</h1>
+    <p>Saari negativity, tension aur bure din jala dete hain 🔥<br><br>
+    Aur ek choti si wish maangte hain 🙈</p>
+    <button onclick="nextPage(3)">Wish kya hai? 💛</button>
+</div>
+
+<div class="page" id="page3">
+    <h1>💖 Secret Wish 💖</h1>
+    <p>Iss saal meri life me khushiyan thodi zyada ho…<br>
+    Aur aap thodi aur kareeb ho 😌💛<br><br>
+    Waise… Holika ki agni burai jalati hai,<br>
+    Lekin aapki smile dil pighla deti hai 🔥😊</p>
+    <button onclick="alert('Ab reply kiye bina mat jana 😉🔥')">Smile aayi? 😌</button>
+</div>
+
+<div class="fire"></div>
+
+<script>
+function nextPage(pageNumber){
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page'+pageNumber).classList.add('active');
+}
+</script>
+
+</body>
+</html>
